@@ -24,6 +24,11 @@ public class Main extends JavaPlugin implements Listener {
 
 	@EventHandler
 	public void cmd(PlayerCommandPreprocessEvent e) {
-		cfg.addCmd(e.getMessage().split(" ")[0]);
+		String[] msg = e.getMessage().split(" ");
+		if (msg.length == 1)
+			cfg.addCmd(msg[0] + "");
+		else if (msg.length >= 2)
+			cfg.addCmd(msg[0] + " " + msg[1]);
+
 	}
 }
