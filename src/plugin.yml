@@ -1,0 +1,7 @@
+name: OneStatsCmd
+version: 1.0.0
+author: DarkPhantom1337
+description: OneStatsCmd
+main: ua.darkphantom1337.onestatscmd.Main
+commands:
+  onestats:
