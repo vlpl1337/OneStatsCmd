@@ -31,7 +31,7 @@ public class StatsCmd implements CommandExecutor {
 						String s1 = "§e[OneStatsCmd] §f-> §aÑòàòèñòèêà èñïîëüçîâàíèÿ êîìàíä:\n";
 						int i = 1;
 						for (String s : plugin.cfg.getAllCmds().keySet()) {
-							if (i >= (ln * 10) - 10)
+							if (i >= (ln * 10) - 10 && i <= (ln * 10))
 								s1 += "§f" + i + ". §e" + s + " §f- §6" + plugin.cfg.getN(s) + " ğàç(à)\n";
 							i++;
 						}
